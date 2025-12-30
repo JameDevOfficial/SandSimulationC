@@ -17,31 +17,6 @@
       "-std=c++17",
       "-c",
       "-o",
-      "obj/x64/Debug/SandSimulationC/resource_dir.o",
-      "../../include/resource_dir.h"
-    ],
-    "directory": "C:/Users/jameb/OneDrive - Schulzentrum Ybbs/GithubRepos/SandSimulationC/build/build_files",
-    "file": "C:/Users/jameb/OneDrive - Schulzentrum Ybbs/GithubRepos/SandSimulationC/include/resource_dir.h",
-    "output": "C:/Users/jameb/OneDrive - Schulzentrum Ybbs/GithubRepos/SandSimulationC/build/build_files/obj/x64/Debug/SandSimulationC/resource_dir.o"
-  },
-  {
-    "arguments": [
-      "g++",
-      "-MD",
-      "-MP",
-      "-DDEBUG",
-      "-DPLATFORM_DESKTOP",
-      "-DGRAPHICS_API_OPENGL_33",
-      "-D_WIN32",
-      "-I../../src",
-      "-I../../include",
-      "-I../external/raylib-master/src",
-      "-m64",
-      "-Wshadow",
-      "-g",
-      "-std=c++17",
-      "-c",
-      "-o",
       "obj/x64/Debug/SandSimulationC/main.o",
       "../../src/main.c"
     ],
